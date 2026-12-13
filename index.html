@@ -1,190 +1,206 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Nini Baltero | IT portfolio</title>
-        <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
-        <style>
-            :root{--night:#14161b;--panel:#20242c;--red:#c1121f;--signal:#f2c14e;--bone:#eceae4}
-            *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-            body{background:var(--night);color:var(--bone);font:1.05rem/1.6 'Atkinson Hyperlegible',sans-serif}
-            h1,h2,h3{font-family:'Big Shoulders Display',Impact,sans-serif;line-height:1}
-            h1{font-size:clamp(3.5rem,11vw,7.5rem)}h2{font-size:2.8rem;margin-bottom:1.5rem}h3{font-size:1.7rem}
-            a{color:var(--signal)}:focus-visible{outline:3px solid var(--signal)}
-            nav{position:sticky;top:0;background:var(--night);border-bottom:4px solid var(--red);display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem 1.5rem;padding:.7rem;z-index:1}
-            nav a{color:var(--bone);text-decoration:none}
-            section,header{max-width:1050px;margin:auto;padding:4rem 1.25rem}section{scroll-margin-top:3.5rem}
-            header{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:2rem;align-items:center}
-            header img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:65% center;clip-path:polygon(12% 0,100% 0,88% 100%,0 100%)}
-            header p{margin-top:1rem}
-            .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:1rem}
-            article{background:var(--panel);padding:1.5rem;border-left:6px solid var(--red)}article p{margin-top:.7rem}
-            .big{grid-column:1/-1;background:var(--red)}
-            .tags{font-size:.9rem;opacity:.8}
-            .certs a{color:var(--bone);text-decoration:none}.certs img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;display:block}
-            details{border-bottom:1px solid #444}summary{cursor:pointer;padding:.8rem 0;font:800 1.7rem 'Big Shoulders Display',Impact,sans-serif}
-            details[open] summary{color:var(--signal)}
-            ul{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0 0 1.2rem}li{background:var(--panel);padding:.35rem .8rem}
-            footer{text-align:center;padding:2rem;border-top:4px solid var(--red)}
-            </style>
-        </head>
-    <body>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nini’s Portfolio</title>
+    <link rel="icon" href="images/logo.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=Tektur:wght@500;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ===== NAVIGATION BAR ===== -->
     <nav>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#certificates">Certificates</a>
-        <a href="#hobbies">Hobbies</a>
-        <a href="#contact">Contact</a>
+    <a href="index.html" aria-current="page">START!</a>
+    <a href="projects.html">Projects</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="contact.html">Connect</a>
     </nav>
-    <header id="about">
-        <div>
-            <h1>Nini Baltero</h1>
-            <p>I’m a 4th year BS Information Technology student at St. Paul University Manila, specializing in Cybersecurity, and I’m looking for an OJT.</p>
-            <p>I work with Java, Python, C#, PHP, MySQL, HTML and CSS.</p>
-        </div>
-        <img src="images/home.jpg" alt="Nini cheering on a jet ski">
+
+    <!-- === BANNER === -->
+    <header>
+    <div>
+        <h1>Hi! I’m Nini.</h1>
+        <p>Alliyah Margarette Nicole R. Baltero</p>
+        <br>
+        <p>I am a 4th year Bachelor of Science in Information Technology student in St. Paul University Manila. I have been the Treasurer of the Junior Philippine Computer Society - SPU Manila Chapter since A.Y. 2025-2026 and for the A.Y. 2026 - 2027.</p>
+        <br>
+        <p><a class="btn" href="resume.pdf">View my Resume</a>  <a class="btn" href="cv.pdf">View my CV</a></p>
+    </div>
+    <div>
+        <h1 style="text-align: center; text-decoration: underline;">SKILLS:</h1>
+        <p><b>Programming and Database:</b> PHP, HTML, CSS, Python, C#, Java, SQL</p>
+        <br>
+        <p><b>Development Tools:</b> Visual Studio Code, Visual Studio 2026, Laravel (PHP Framework), GitHub, Git</p>
+        <br>
+        <p><b>Development Tools:</b> Microsoft 365, OBS Studio, Google Workspace, Canva</p>
+        <br>
+        <p><b>Organizational:</b> Event Coordination and Logistics, Digital File Organization, Documentation</p>
+    </div>
     </header>
-    <section id="projects">
-        <h2>Projects</h2>
-        <div class="grid">
-            <article class="big">
-                <h3>Dormitory Management System</h3>
-                <p>Our capstone: a dashboard, pass slips, room assignments and automated reports, with facial recognition logging dormers’ time in and out.</p>
-                <p class="tags">PHP, MySQL, facial recognition</p>
-                <a href="https://spumdorms.tech">Visit the live site</a>
-            </article>
-            <article>
-                <h3>Subject Offerings Viewing System</h3>
-                <p>A desktop app to upload, view, update and delete subject offering PDFs by academic year, semester and program.</p>
-                <p class="tags">C#, Windows Forms, MS Access</p>
-            </article>
-            <article>
-                <h3>Events Booking System</h3>
-                <p>A desktop app for booking and managing wedding, birthday and baptism packages, with receipts.</p>
-                <p class="tags">C#, Windows Forms, MS Access</p>
-            </article>
-            <article>
-                <h3>CSIT Website</h3>
-                <p>A personal initiative for CSIT, not online yet.</p>
-                <p class="tags">WordPress</p>
-            </article>
-        </div>
+
+    <!-- === PROJECTS === -->
+    <section>
+    <h2>Projects</h2>
+    <div class="grid">
+        <a class="card" href="projects.html#dms">
+            <span class="shot ph"><img class="shot" src="images/projects/dms.jpg" alt="" onerror="this.remove()"></span>
+            <h3>DMS with Facial Recognition</h3><br>
+            <p><b>Capstone Project: </b>an AI-Enhanced Dormitory Management System with an integrated Facial Recognition Module and Data Analytics for St. Paul University Manila.</p>
+            <b>View →</b>
+        </a>
+        <a class="card" href="projects.html#sovs">
+            <span class="shot ph"><img class="shot" src="images/projects/sovs.jpg" alt="" onerror="this.remove()"></span>
+            <h3>SOVS</h3><br>
+            <p><b>Major Final Project: </b>a Subject Offerings Viewing System for the subjects offered per semester of the College of Business and Management.</p>
+            <b>View →</b>
+        </a>
+        <a class="card" href="projects.html#csit">
+            <span class="shot ph"><img class="shot" src="images/projects/csit.jpg" alt="" onerror="this.remove()"/></span>
+            <h3>CSIT Website</h3><br>
+            <p><b>Personal Initiative: </b>a website for the Computer Science and Information Technology program and the Junior Philippine Computer Society - SPU Manila Chapter.</p>
+            <b>View →</b>
+        </a>
+    </div>
     </section>
-    <section id="certificates">
-        <h2>Certificates</h2>
-        <div class="grid certs">
-            <a href="images/cert1.jpg" target="_blank">
-                <img src="images/cert1.jpg" alt="Microsoft Azure Fundamentals certificate" loading="lazy">
-                <span>Microsoft Azure Fundamentals</span>
-            </a>
-            <a href="images/cert2.jpg" target="_blank">
-                <img src="images/cert2.jpg" alt="Codecademy certificate" loading="lazy">
-                <span>Codecademy</span>
-            </a>
-            <a href="images/cert3.jpg" target="_blank">
-                <img src="images/cert3.jpg" alt="Codecademy certificate" loading="lazy">
-                <span>Codecademy</span>
-            </a>
-            <a href="images/cert4.jpg" target="_blank">
-                <img src="images/cert4.jpg" alt="Codecademy certificate" loading="lazy">
-                <span>Codecademy</span>
-            </a>
-            <a href="images/cert5.jpg" target="_blank">
-                <img src="images/cert5.jpg" alt="Codecademy certificate" loading="lazy">
-                <span>Codecademy</span>
-            </a>
-            <a href="images/cert6.jpg" target="_blank">
-                <img src="images/cert6.jpg" alt="Codecademy certificate" loading="lazy">
-                <span>Codecademy</span>
-            </a>
-            <a href="images/cert7.jpg" target="_blank">
-                <img src="images/cert7.jpg" alt="Cisco certificate" loading="lazy">
-                <span>Cisco</span>
-            </a>
-            <a href="images/cert8.jpg" target="_blank">
-                <img src="images/cert8.jpg" alt="Cisco certificate" loading="lazy">
-                <span>Cisco</span>
-            </a>
-            <a href="images/cert9.jpg" target="_blank">
-                <img src="images/cert9.jpg" alt="Cisco certificate" loading="lazy">
-                <span>Cisco</span>
-            </a>
-        </div>
+    <section>
+    <h2>Organization Events</h2>
+    <div class="grid">
+        <a class="card" href="projects.html#network">
+            <span class="shot ph"><img class="shot" src="images/projects/networking.jpg" alt="" onerror="this.remove()"></span>
+            <h3>NetWork: Hands-On with SPUM’s Network</h3>
+            <b>View →</b></a>
+        <a class="card" href="projects.html#flcc">
+            <span class="shot ph"><img class="shot" src="images/flcc.jpg" alt="" onerror="this.remove()"></span>
+        <h3>FLCC 2026</h3>
+        <b>View →</b>
+        </a>
+        <a class="card" href="projects.html#hope">
+            <span class="shot ph"><img class="shot" src="images/hope.jpg" alt="" onerror="this.remove()"></span>
+            <h3>Concert for HOPE</h3>
+            <b>View →</b>
+        </a>
+    </div>
+    </section>
+    
+    <!-- ===== ACHIEVEMENTS ===== -->
+    <section>
+    <h2>Awards</h2>
+    <div class="grid">
+        <a class="card" href="achievements.html#honors">
+            <span class="shot ph"><img class="shot" src="images/honors.jpg" alt="" onerror="this.remove()"></span>
+            <h3>Academic Achievements</h3>
+            <p>President’s List and Dean’s List</p>
+            <b>View →</b>
+        </a>
+        <a class="card" href="achievements.html#organization">
+            <span class="shot ph"><img class="shot" src="images/organization.jpg" alt="" onerror="this.remove()"></span>
+            <h3>Co-Curricular Certificates</h3>
+            <p>Organizational and Personal Certificates</p>
+            <b>View →</b>
+        </a>
+        <a class="card" href="achievements.html#certifications">
+            <span class="shot ph"><img class="shot" src="images/achievements/certifications/cert1.jpg" alt=""></span>
+            <h3>Official Certifications</h3>
+            <p>Microsoft Azure Fundamentals (AZ-900)</p>
+            <b>View →</b>
+        </a>
+        <a class="card" href="achievements.html#certificates">
+            <span class="shot ph"><img class="shot" src="images/achievements/certificates/cert2.jpg" alt=""></span>
+            <h3>Certificates</h3>
+            <p>for Completion, Participation, Appreciation</p>
+            <b>View →</b>
+        </a>
+    </div>
     </section>
 
-    <section id="hobbies">
-        <h2>Off duty</h2>
-        <details name="hobby" open>
+    <!-- ===== HOBBIES ==== -->
+    <section>
+        <h2>My Hobbies</h2>
+        <details name="hobby">
             <summary>Games</summary>
-                <ul>
-                    <li>Call of Duty: Mobile</li>
-                    <li>Cooking Fever</li>
-                    <li>Minecraft</li>
-                    <li>Terraria</li>
-                    <li>World War Z</li>
-                    <li>VALORANT</li>
-                    <li>PC Building Simulator</li>
-                    <li>Tomb Raider: Definitive Survivor Trilogy</li>
-                </ul>
-            </details>
-            <details name="hobby">
-                <summary>Watching</summary>
-                <ul>
-                    <li>Batman and Superman: Battle of the Super Sons</li>
-                    <li>Batman: Caped Crusader</li>
-                    <li>The Dark Knight Trilogy</li>
-                    <li>DC’s Legends of Tomorrow</li>
-                    <li>The Flash</li>
-                    <li>Titans</li>
-                    <li>Modern Family</li>
-                    <li>F.R.I.E.N.D.S</li>
-                </ul>
-            </details>
-            <details name="hobby">
-                <summary>Reading</summary>
-                <ul>
-                    <li>Batman: Year One</li>
-                    <li>Wayne Family Adventures</li>
-                    <li>Legends of Tomorrow</li>
-                    <li>Spider-Man 2099</li>
-                    <li>How to Train Your Dragon</li>
-                    <li>The Long Halloween</li>
-                    <li>Diamond no Ace</li>
-                </ul>
-            </details>
-            <details name="hobby">
-                <summary>Music</summary>
-                <ul>
-                    <li>Piano</li>
-                    <li>Ukulele</li>
-                    <li>Guitar</li>
-                </ul>
-            </details>
-            <details name="hobby">
-                <summary>Sports</summary>
-                <ul>
-                    <li>Badminton</li>
-                    <li>Swimming</li>
-                    <li>Basketball</li>
-                    <li>Bowling</li>
-                    <li>Billiards</li>
-                    <li>Table tennis</li>
-                    <li>Rubik’s Cube(?)</li>
-                </ul>
-            </details>
-        </section>
+            <ul>
+                <li>Minecraft (Sandbox)</li>
+                <li>Terraria (Sandbox)</li>
+                <li>Stardew Valley (Simulation)</li>
+                <li>PC Building Simulator (Simulation)</li>
+                <li>Cooking Fever (Simulation)</li>
+                <li>VALORANT (FPS)</li>
+                <li>Call of Duty: Mobile (FPS)</li>
+                <li>World War Z (Third-Person Shooter)</li>
+                <li>Batman: Arkham Series (Action-Adventure)</li>
+                <li>Uncharted: Legacy of Thieves Collection (Action-Adventure)</li>
+                <li>Tomb Raider: Definitive Survivor Trilogy (Action-Adventure)</li>
+            </ul>
+        </details>
+        <details name="hobby">
+            <summary>Movies and series</summary>
+            <ul>
+                <li>Marvel Cinematic Universe / MCU (Franchise)</li>
+                <li>DC Universe / DCU (Franchise)</li>
+                <li>DC Animated Universe / DCAU (Franchise)</li>
+                <li>F.R.I.E.N.D.S (Series)</li>
+                <li>Modern Family (Series)</li>
+                <li>Batman: Caped Crusader (Series)</li>
+                <li>DC’s Legends of Tomorrow (Series)</li>
+                <li>The Flash (Series)</li>
+                <li>Titans (Series)</li>
+                <li>Harry Potter (Movie Series)</li>
+                <li>How to Train Your Dragon (Movie Series)</li>
+                <li>Pirates of the Carribean (Movie Series)</li>
+                <li>The Dark Knight Trilogy (Movie Series)</li>
+                <li>Batman and Superman: Battle of the Super Sons (Movie)</li>
+                <li>Batman: Ninja (Movie Series)</li>
+            </ul>
+        </details>
+        <details name="hobby">
+            <summary>Comics and books</summary>
+            <ul>
+                <li>Batman: Year One (Comic)</li>
+                <li>Wayne Family Adventures (Comic)</li>
+                <li>Legends of Tomorrow (Comic)</li>
+                <li>Spider-Man 2099 (Comic)</li>
+                <li>The Long Halloween (Comic)</li>
+                <li>Diamond no Ace (Manga)</li>
+                <li>How to Train Your Dragon (Book)</li>
+                <li>The Curious Incident of the Dog in the Night-Time (Book)</li>
+            </ul>
+        </details>
+        <details name="hobby">
+            <summary>Instruments</summary>
+            <ul>
+                <li>Piano</li>
+                <li>Ukulele</li>
+                <li>Guitar</li>
+            </ul>
+        </details>
+        <details name="hobby">
+            <summary>Sports</summary>
+            <ul>
+                <li>Badminton</li>
+                <li>Swimming</li>
+                <li>Basketball</li>
+                <li>Bowling</li>
+                <li>Billiards</li>
+                <li>Table tennis</li>
+                <li>Rubik’s Cube</li>
+            </ul>
+        </details>
+    </section>
 
-        <section id="contact">
-            <h2>Contact me</h2>
-            <p><a href="mailto:resurreccion.nini@gmail.com">resurreccion.nini@gmail.com</a></p>
 
-            <p><a href="https://www.linkedin.com/in/alliyah-margarette-nicole-baltero-aa7659337/">LinkedIn</a></p>
-
-        </section>
-
-        <footer>Alliyah Margarette Nicole R. Baltero</footer>
-
-    </body>
-
+    <script>
+    function o() {
+        var e = document.getElementById(location.hash.slice(1));
+        if (e) {
+        e.open = true;
+        e.scrollIntoView();
+        }
+    }
+    o();
+    addEventListener("hashchange", o);
+    </script>
+    
+    <footer>BALTERO, Alliyah Margarette Nicole R. | BSIT 4</footer>
+</body>
 </html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Connect | Nini’s Portfolio</title>
+    <link rel="icon" href="images/logo.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=Tektur:wght@500;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ===== NAVIGATION BAR ===== -->
+    <nav>
+        <a href="index.html">START!</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="contact.html" aria-current="page">Connect</a>
+    </nav>
+
+    <section>
+    <h2>Contact me through</h2>
+    <div class="grid">
+        <div class="social">
+            <h3>Email / Phone</h3>
+            <img src="images/email.jpg" alt="">
+            <p>resurreccion.nini@gmail.com<br>0956 156 8158</p>
+            <a class="btn" href="mailto:resurreccion.nini@gmail.com">Send me an email -&gt;</a>
+        </div>
+        <div class="social">
+            <h3>LinkedIn</h3>
+            <img src="images/linkedin.jpg" alt="">
+            <p>Click the button to view my LinkedIn account</p>
+            <a class="btn" href="https://www.linkedin.com/in/nicole-baltero/">Go to LinkedIn -&gt;</a>
+        </div>
+        <div class="social">
+            <h3>Facebook</h3>
+            <img src="images/facebook.jpg" alt="">
+            <p>Click the button to contact me through my Facebook account</p>
+            <a class="btn" href="https://www.facebook.com/niniconiconini">Go to Facebook -&gt;</a>
+        </div>
+    </div>
+    </section>
+    <section>
+        <h2>Send a message</h2>
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+            <label>Name<input name="name" required></label>
+            <label>Email<input type="email" name="email" required></label>
+            <label>Message
+                <textarea name="message" rows="5" required></textarea>
+            </label>
+            <button class="btn">Send</button>
+        </form>
+        <p style="text-align: center;">Or email <a href="mailto:resurreccion.nini@gmail.com">resurreccion.nini@gmail.com</a></p>
+    </section>
+
+    <script>
+        function o() {
+            var e = document.getElementById(location.hash.slice(1));
+            if (e) {
+            e.open = true;
+            e.scrollIntoView();
+            }
+        }
+        o();
+        addEventListener("hashchange", o);
+    </script>
+
+    <footer>BALTERO, Alliyah Margarette Nicole R. | BSIT 4</footer>
+</body>
+</html>

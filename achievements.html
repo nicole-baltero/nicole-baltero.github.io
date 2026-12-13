@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Achievements | Nini’s Portfolio</title>
+    <link rel="icon" href="images/logo.jpg" />
+    <link
+    href="https://fonts.googleapis.com/css2?family=Silkscreen&family=Tektur:wght@500;700&family=IBM+Plex+Mono&display=swap"
+    rel="stylesheet"
+    />
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+    <nav>
+    <a href="index.html">START!</a>
+    <a href="projects.html">Projects</a>
+    <a href="achievements.html" aria-current="page">Achievements</a>
+    <a href="contact.html">Connect</a>
+    </nav>
+    <section>
+    <h2>Achievements</h2>
+    <div class="grid pick">
+        <details class="card" id="sample">
+        <summary>[Sample] Award title</summary>
+        <span class="shot ph"
+            ><img
+            class="shot"
+            src="images/award-1.jpg"
+            alt=""
+            onerror="this.remove()"
+        /></span>
+        <p>[Sample] Date, giver and what it was for. Replace me.</p>
+        </details>
+        <details class="card" id="honors">
+        <summary>Academic honors</summary>
+        <span class="shot ph"
+            ><img
+            class="shot"
+            src="images/honors.jpg"
+            alt=""
+            onerror="this.remove()"
+        /></span>
+        <ul>
+            <li>President’s List, 2nd sem 2023–2024</li>
+            <li>Dean’s List, both sems 2024–2025</li>
+            <li>Dean’s List, 1st sem 2025–2026</li>
+        </ul>
+        </details>
+        <details class="card" id="organization">
+        <summary>Organization</summary>
+        <span class="shot ph"
+            ><img
+            class="shot"
+            src="images/organization.jpg"
+            alt=""
+            onerror="this.remove()"
+        /></span>
+        <p>
+            Treasurer of JPCS SPU Manila Chapter, named Co-Curricular
+            Organization of the Year, A.Y. 2025–2026. I coordinate logistics,
+            give technical support and moved our files from Google Workspace to
+            Microsoft 365.
+        </p>
+        </details>
+        <details class="card" id="certificates">
+        <summary>Certificates</summary>
+        <div class="grid">
+            <a class="cert" href="images/cert2.jpg" target="_blank"
+            ><img
+                src="images/cert2.jpg"
+                alt="Learn How to Code"
+                loading="lazy"
+            /><span>Learn How to Code</span></a
+            ><a class="cert" href="images/cert3.jpg" target="_blank"
+            ><img
+                src="images/cert3.jpg"
+                alt="Code Foundations"
+                loading="lazy"
+            /><span>Code Foundations</span></a
+            ><a class="cert" href="images/cert4.jpg" target="_blank"
+            ><img
+                src="images/cert4.jpg"
+                alt="Python: Deques"
+                loading="lazy"
+            /><span>Python: Deques</span></a
+            ><a class="cert" href="images/cert5.jpg" target="_blank"
+            ><img src="images/cert5.jpg" alt="Java OOP" loading="lazy" /><span
+                >Java OOP</span
+            ></a
+            ><a class="cert" href="images/cert6.jpg" target="_blank"
+            ><img
+                src="images/cert6.jpg"
+                alt="Linear Data Structures"
+                loading="lazy"
+            /><span>Linear Data Structures</span></a
+            ><a class="cert" href="images/cert7.jpg" target="_blank"
+            ><img
+                src="images/cert7.jpg"
+                alt="Packet Tracer Basics"
+                loading="lazy"
+            /><span>Packet Tracer Basics</span></a
+            ><a class="cert" href="images/cert8.jpg" target="_blank"
+            ><img
+                src="images/cert8.jpg"
+                alt="Networking with Packet Tracer"
+                loading="lazy"
+            /><span>Networking with Packet Tracer</span></a
+            ><a class="cert" href="images/cert9.jpg" target="_blank"
+            ><img
+                src="images/cert9.jpg"
+                alt="IoT with Packet Tracer"
+                loading="lazy"
+            /><span>IoT with Packet Tracer</span></a
+            >
+        </div>
+        </details>
+        <details class="card" id="certifications">
+        <summary>Certifications</summary>
+        <div class="grid">
+            <a class="cert" href="images/cert1.jpg" target="_blank"
+            ><img
+                src="images/cert1.jpg"
+                alt="Microsoft Azure Fundamentals (AZ-900)"
+                loading="lazy"
+            /><span>Microsoft Azure Fundamentals (AZ-900)</span></a
+            >
+        </div>
+        </details>
+        <details class="card" id="training">
+        <summary>Training and seminars</summary>
+        <ul>
+            <li>Cisco: Hardware and Upgrade Support</li>
+            <li>Version Control 101: A GitHub Workshop</li>
+            <li>PSITE-NCR Student Congress 2024 and 2026</li>
+            <li>Microsoft Azure Training</li>
+            <li>Tech Talk: Cybersecurity</li>
+        </ul>
+        </details>
+    </div>
+    </section>
+    <script>
+    document.querySelectorAll(".pick").forEach((g) => {
+        const panel = document.createElement("div");
+        panel.className = "panel";
+        panel.setAttribute("aria-live", "polite");
+        g.after(panel);
+        const items = [...g.children];
+        function show(d, scroll) {
+        items.forEach((x) => x.classList.toggle("on", x === d));
+        const h = document.createElement("h3");
+        h.textContent = d.querySelector("summary").textContent;
+        panel.replaceChildren(
+            h,
+            ...[...d.children].slice(1).map((n) => n.cloneNode(true)),
+        );
+        if (scroll)
+            panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+        items.forEach((d) =>
+        d.querySelector("summary").addEventListener("click", (e) => {
+            e.preventDefault();
+            show(d, true);
+        }),
+        );
+        function fromLink() {
+        const d = items.find((x) => x.id === location.hash.slice(1));
+        if (d) show(d, true);
+        return d;
+        }
+        addEventListener("hashchange", fromLink);
+        if (!fromLink()) show(items[0]);
+    });
+    </script>
+    <footer>BALTERO, Alliyah Margarette Nicole R. | BSIT 4</footer>
+</body>
+</html>
