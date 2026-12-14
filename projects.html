@@ -7,277 +7,250 @@
     <link rel="icon" href="images/logo.jpg">
     <link href="https://fonts.googleapis.com/css2?family=Silkscreen&family=Tektur:wght@500;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
     <link href="style.css" rel="stylesheet">
+    <style>
+        .projects { grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
+        .buttons { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+        .panel > p, .panel > .grid { margin-top: 1rem; }
+        .panel .grid .shot { object-fit: contain; }
+    </style>
 </head>
 <body>
-    <!-- ===== NAVIGATION BAR ===== -->
     <nav>
         <a href="index.html">START!</a>
         <a href="projects.html" aria-current="page">Projects</a>
         <a href="achievements.html">Achievements</a>
         <a href="contact.html">Connect</a>
     </nav>
-
-    <!-- ===== PROJECTS ===== -->
     <section>
     <h2>Projects</h2>
-    <div class="grid pick">
+    <div class="grid pick projects">
         <details class="card" id="dms">
-            <summary>
-                <span class="shot ph"><img class="shot"src="images/projects/dms.jpg" alt=""onerror="this.remove()" /></span>
-                Dormitory Management System
-            </summary>
-            <p>Developing an AI-Enhanced Dormitory Management System with Data Analytics for St. Paul University Manila was our capstone project (with Marc Adriel D. Ngo and Alleah Mai Andrada). We were able to develop a web-application containing a homepage for announcements, reviews page, pass slip request page for going out, user management, dormitory and room management, data analytics and logs view to aid in monthly report making and resident tracking, an integrated facial recognition module to automate resident time in and time outs.</p>
-            <br>
-            <p><b>My role:</b> Leader &Full Stack Developer: Frontend, Backend, Database</p>
-            <br>
-            <p class="tags"><b>Tech Stack:</b> <span>Laravel</span><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></p>
-            <br>
-            <p><a class="btn" href="https://spumdorms.tech">Visit the live site</a> <a class="btn" href="REPO_URL">Go to DMS GitHub</a> <a class="btn" href="REPO_URL">Go to Facial Recognition GitHub</a></p>
+            <summary><span class="shot ph"><img class="shot" src="images/projects/dms.jpg" alt="" onerror="this.remove()"></span>Dormitory Management System (DormAItrics) (Capstone)</summary>
+            <p>An AI-Enhanced Dormitory Management System with Data Analytics for St. Paul University Manila. Dormers file pass slips, raise concerns and leave reviews, staff manage rooms, records and announcements, and facial recognition checks pass slips and logs entries and exits automatically.</p>
+            <p class="tags"><b>Tech Stack:</b> <span>Laravel</span><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>Python</span><span>OpenCV</span></p>
+            <p><b>My role:</b> Team leader and main developer (frontend, backend, database, facial recognition)</p>
+            <p><b>Team Members:</b> Marc Adriel D. Ngo, Alleah Mai Andrada</p>
+            <p><b>Rating:</b> ⭐ 4.47/5 (15 respondents)</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/projects/dms-1.jpg" alt="Dormitory Management System (DormAItrics) screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/projects/dms-2.jpg" alt="Dormitory Management System (DormAItrics) screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/projects/dms-3.jpg" alt="Dormitory Management System (DormAItrics) screenshot 3" onerror="this.remove()"></span></div>
+            <p class="buttons"><a class="btn" href="https://spumdorms.tech">Visit the live site</a><a class="btn" href="REPO_URL">DMS GitHub</a><a class="btn" href="REPO_URL">Facial Recognition GitHub</a><a class="btn" href="images/projects/dms_paper.pdf" target="_blank">View Paper</a></p>
         </details>
-
         <details class="card" id="sovs">
-            <summary>
-                <span class="shot ph"><img class="shot" src="images/projects/sovs.jpg" alt="" onerror="this.remove()" /></span>
-                Subject Offerings Viewing System
-            </summary>
-            <p><b>Overview:</b> A system for viewing subject offerings per
-                semester, made for the College of Business and Management.</p>
-            <p><b>My role:</b> Leader, Full Stack Developer (Main System Developer)</p>
-            <p class="tags">
-                <span>C#</span><span>Windows Forms</span><span>MS Access</span>
-            </p>
-            <p><a class="btn" href="REPO_URL">Go to SOVS GitHub</a></p>
-        </details>
-        <details class="card" id="events-booking">
-        <summary>
-            <span class="shot ph"
-            ><img
-                class="shot"
-                src="images/events-booking.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            >Events Booking System
-        </summary>
-        <p>
-            <b>Overview:</b> A desktop app for booking and managing wedding,
-            birthday and baptism packages, with receipts.
-        </p>
-        <p><b>My role:</b> Leader</p>
-        <p class="tags">
-            <span>C#</span><span>Windows Forms</span><span>MS Access</span>
-        </p>
-        <p><!-- GitHub: <a href="REPO_URL">GitHub repo</a> --></p>
+            <summary><span class="shot ph"><img class="shot" src="images/projects/sovs.jpg" alt="" onerror="this.remove()"></span>Subject Offerings Viewing System (SOVS) (Final Project)</summary>
+            <p>A desktop system that centralizes subject offerings for SPU Manila’s College of Business and Management. Users browse by program and semester, and CBM staff upload, update and delete records.</p>
+            <p class="tags"><b>Tech Stack:</b> <span>C#</span><span>Windows Forms</span><span>Visual Studio</span><span>MS Access</span></p>
+            <p><b>My role:</b> Team leader and lead developer</p>
+            <p><b>Team Members:</b> Juaqin Aiñigo D. Domingo, Jan Caitlin E. Ermitanio, Sirielle Gyle A. Mirhan, Marc Adriel D. Ngo</p>
+            <p><b>Rating:</b> ⭐ Usability 4.86/5, readability 5/5 (7 students)</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/projects/sovs-1.jpg" alt="Subject Offerings Viewing System (SOVS) screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/projects/sovs-2.jpg" alt="Subject Offerings Viewing System (SOVS) screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/projects/sovs-3.jpg" alt="Subject Offerings Viewing System (SOVS) screenshot 3" onerror="this.remove()"></span></div>
+            <p class="buttons"><a class="btn" href="REPO_URL">SOVS GitHub</a><a class="btn" href="images/projects/sovs_paper.pdf" target="_blank">View Paper</a></p>
         </details>
         <details class="card" id="csit">
-        <summary>
-            <span class="shot ph"
-            ><img
-                class="shot"
-                src="images/csit.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            >CSIT Website
-        </summary>
-        <p>
-            <b>Overview:</b> A personal initiative: a website for the CSIT
-            program and JPCS. Not online yet.
-        </p>
-        <p><b>My role:</b> Leader</p>
-        <p class="tags"><span>WordPress</span></p>
-        <p><!-- GitHub: <a href="REPO_URL">GitHub repo</a> --></p>
+            <summary><span class="shot ph"><img class="shot" src="images/projects/csit.jpg" alt="" onerror="this.remove()"></span>CSIT and JPCS Website (Personal Initiative)</summary>
+            <p>A website for SPU Manila’s Computer Science and Information Technology programs of St. Paul University manila and the Junior Philippine Computer Society - SPU Manila Chapter.</p>
+            <p class="tags"><b>Tech Stack:</b> <span>WordPress</span><span>MySQL</span></p>
+            <p><b>My role:</b> Developer</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/projects/csit-1.jpg" alt="CSIT and JPCS Website screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/projects/csit-2.jpg" alt="CSIT and JPCS Website screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/projects/csit-3.jpg" alt="CSIT and JPCS Website screenshot 3" onerror="this.remove()"></span></div>
+        </details>
+        <details class="card" id="events-booking">
+            <summary><span class="shot ph"><img class="shot" src="images/projects/ems.jpg" alt="" onerror="this.remove()"></span>Events Booking System (Booking JAN) (Final Project)</summary>
+            <p>A desktop system for booking and managing wedding, birthday and baptism packages, from choosing a package to getting a receipt.</p>
+            <p class="tags"><b>Tech Stack:</b> <span>C#</span><span>Windows Forms</span><span>MS Access</span></p>
+            <p><b>My role:</b> Team leader</p>
+            <p><b>Team Members:</b> Alleah Mai Andrada, Juaqin Aiñigo D. Domingo</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/projects/ems-1.jpg" alt="Events Booking System (Booking JAN) screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/projects/ems-2.jpg" alt="Events Booking System (Booking JAN) screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/projects/ems-3.jpg" alt="Events Booking System (Booking JAN) screenshot 3" onerror="this.remove()"></span></div>
+            <p class="buttons"><a class="btn" href="REPO_URL">Booking GitHub</a></p>
+        </details>
+        <details class="card" id="gsrs">
+            <summary><span class="shot ph"><img class="shot" src="images/projects/gs.jpg" alt="" onerror="this.remove()"></span>GS Reservation System (Final Project)</summary>
+            <p>A reservation website for SPU Manila’s General Services Office, with office information, reservations, feedback and contact pages.</p>
+            <p class="tags"><b>Tech Stack:</b> <span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></p>
+            <p><b>My role:</b> Team leader</p>
+            <p><b>Team Members:</b> Alleah Mai Andrada, Sirielle Gyle A. Mirhan</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/projects/gs-1.jpg" alt="GS Reservation System screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/projects/gs-2.jpg" alt="GS Reservation System screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/projects/gs-3.jpg" alt="GS Reservation System screenshot 3" onerror="this.remove()"></span></div>
+            <p class="buttons"><a class="btn" href="REPO_URL">GS GitHub</a></p>
+        </details>
+        <details class="card" id="cbm">
+            <summary><span class="shot ph"><img class="shot" src="images/projects/cbm.jpg" alt="" onerror="this.remove()"></span>CBM Website (Personal Initiative)</summary>
+            <p>A website spotlighting SPU Manila’s College of Business and Management and its organizations.</p>
+            <p class="tags"><b>Tech Stack:</b> <span>WordPress</span><span>MySQL</span></p>
+            <p><b>My role:</b> Developer</p>
+            <p><b>Team Members:</b> Carl Marcus V. Jimenez</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/projects/cbm-1.jpg" alt="CBM Website screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/projects/cbm-2.jpg" alt="CBM Website screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/projects/cbm-3.jpg" alt="CBM Website screenshot 3" onerror="this.remove()"></span></div>
         </details>
     </div>
     </section>
     <section>
-    <h2>JPCS Events</h2>
+    <h2>Events 2026–2027</h2>
     <div class="grid pick">
-        <details class="card" id="network">
-        <summary>
-            <span class="shot ph"
-            ><img
-                class="shot"
-                src="images/network.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            >NetWork: Hands-On with SPUM’s Network
-        </summary>
-        <p><b>Overview:</b> [Sample] Short summary of the event.</p>
-        <p><b>My role:</b> [Sample] Logistics and technical support.</p>
-        <p>
-            <b>What I did:</b> [Sample] Set up devices and handled the audio and
-            video.
-        </p>
-        <div class="grid">
-            <span class="shot ph"
-            ><img
-                class="shot"
-                src="images/network-1.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            ><span class="shot ph"
-            ><img
-                class="shot"
-                src="images/network-2.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            ><span class="shot ph"
-            ><img
-                class="shot"
-                src="images/network-3.jpg"
-                alt=""
-                onerror="this.remove()"
-            /></span>
-        </div>
+        <details class="card" id="appreciation">
+            <summary><span class="shot ph"><img class="shot" src="images/appreciation.jpg" alt="" onerror="this.remove()"></span>CBM Appreciation Night ’26</summary>
+            <p><b>Date:</b> 2026</p>
+            <p><b>Overview:</b> An appreciation night for the College of Business and Management.</p>
+            <p><b>My role:</b> PPT and music/sounds lead</p>
+            <p><b>What I did:</b> I led the team on what to do for the PPT and the music and sounds.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/appreciation-1.jpg" alt="CBM Appreciation Night ’26 screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/appreciation-2.jpg" alt="CBM Appreciation Night ’26 screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/appreciation-3.jpg" alt="CBM Appreciation Night ’26 screenshot 3" onerror="this.remove()"></span></div>
+            <p class="buttons"><a class="btn" href="https://www.facebook.com/share/p/1EEnVYVK8k/">View Facebook post</a></p>
         </details>
-        <details class="card" id="servers">
-        <summary>
-            <span class="shot ph"
-            ><img
-                class="shot"
-                src="images/servers.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            >Configure Servers, Improve Techniques
-        </summary>
-        <p><b>Overview:</b> [Sample] Short summary of the event.</p>
-        <p><b>My role:</b> [Sample] Logistics and technical support.</p>
-        <p>
-            <b>What I did:</b> [Sample] Set up devices and handled the audio and
-            video.
-        </p>
-        <div class="grid">
-            <span class="shot ph"
-            ><img
-                class="shot"
-                src="images/servers-1.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            ><span class="shot ph"
-            ><img
-                class="shot"
-                src="images/servers-2.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            ><span class="shot ph"
-            ><img
-                class="shot"
-                src="images/servers-3.jpg"
-                alt=""
-                onerror="this.remove()"
-            /></span>
-        </div>
+        <details class="card" id="outreach">
+            <summary><span class="shot ph"><img class="shot" src="images/outreach.jpg" alt="" onerror="this.remove()"></span>CBM Outreach: Strategic Marketing for MSMEs</summary>
+            <p><b>Date:</b> November 9, 2026</p>
+            <p><b>Overview:</b> A CBM outreach program on strategic marketing management for MSMEs, about creating customer value and sustainable competitive advantage.</p>
+            <p><b>My role:</b> Registration</p>
+            <p><b>What I did:</b> I helped with the registration and assisted the participants.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/outreach-1.jpg" alt="CBM Outreach: Strategic Marketing for MSMEs screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/outreach-2.jpg" alt="CBM Outreach: Strategic Marketing for MSMEs screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/outreach-3.jpg" alt="CBM Outreach: Strategic Marketing for MSMEs screenshot 3" onerror="this.remove()"></span></div>
         </details>
-        <details class="card" id="flcc">
-        <summary>
-            <span class="shot ph"
-            ><img
-                class="shot"
-                src="images/flcc.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            >FLCC 2026
-        </summary>
-        <p><b>Overview:</b> [Sample] Short summary of the event.</p>
-        <p><b>My role:</b> [Sample] Logistics and technical support.</p>
-        <p>
-            <b>What I did:</b> [Sample] Set up devices and handled the audio and
-            video.
-        </p>
-        <div class="grid">
-            <span class="shot ph"
-            ><img
-                class="shot"
-                src="images/flcc-1.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            ><span class="shot ph"
-            ><img
-                class="shot"
-                src="images/flcc-2.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            ><span class="shot ph"
-            ><img
-                class="shot"
-                src="images/flcc-3.jpg"
-                alt=""
-                onerror="this.remove()"
-            /></span>
-        </div>
+        <details class="card" id="camerahaus">
+            <summary><span class="shot ph"><img class="shot" src="images/camerahaus.jpg" alt="" onerror="this.remove()"></span>CameraHaus x SPU Manila: Camera Camp Tour 2026</summary>
+            <p><b>Date:</b> September 25, 2026</p>
+            <p><b>Overview:</b> A campus tour program by CameraHaus with SPU Manila.</p>
+            <p><b>My role:</b> PPT and sounds</p>
+            <p><b>What I did:</b> I was in charge of the PPT and assisted with the sounds and music of the program.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/camerahaus-1.jpg" alt="CameraHaus x SPU Manila: Camera Camp Tour 2026 screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/camerahaus-2.jpg" alt="CameraHaus x SPU Manila: Camera Camp Tour 2026 screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/camerahaus-3.jpg" alt="CameraHaus x SPU Manila: Camera Camp Tour 2026 screenshot 3" onerror="this.remove()"></span></div>
+        </details>
+        <details class="card" id="github">
+            <summary><span class="shot ph"><img class="shot" src="images/github.jpg" alt="" onerror="this.remove()"></span>CSIT General Assembly and GitHub Seminar</summary>
+            <p><b>Date:</b> September 10, 2026</p>
+            <p><b>Overview:</b> The CSIT general assembly together with a seminar on GitHub.</p>
+            <p><b>My role:</b> Documents, food and documentation</p>
+            <p><b>What I did:</b> I assisted with the documents, was the runner for food prep and did documentation.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/github-1.jpg" alt="CSIT General Assembly and GitHub Seminar screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/github-2.jpg" alt="CSIT General Assembly and GitHub Seminar screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/github-3.jpg" alt="CSIT General Assembly and GitHub Seminar screenshot 3" onerror="this.remove()"></span></div>
+        </details>
+        <details class="card" id="wika">
+            <summary><span class="shot ph"><img class="shot" src="images/wika.jpg" alt="" onerror="this.remove()"></span>Buwan ng Wika 2026</summary>
+            <p><b>Date:</b> September 4, 2026</p>
+            <p><b>Overview:</b> The university’s celebration of the Filipino language and culture.</p>
+            <p><b>My role:</b> PPT display</p>
+            <p><b>What I did:</b> I was in charge of the PPT display for the program.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/wika-1.jpg" alt="Buwan ng Wika 2026 screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/wika-2.jpg" alt="Buwan ng Wika 2026 screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/wika-3.jpg" alt="Buwan ng Wika 2026 screenshot 3" onerror="this.remove()"></span></div>
         </details>
         <details class="card" id="hope">
-        <summary>
-            <span class="shot ph"
-            ><img
-                class="shot"
-                src="images/hope.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            >Concert for HOPE
-        </summary>
-        <p><b>Overview:</b> [Sample] Short summary of the event.</p>
-        <p><b>My role:</b> [Sample] Logistics and technical support.</p>
-        <p>
-            <b>What I did:</b> [Sample] Set up devices and handled the audio and
-            video.
-        </p>
-        <div class="grid">
-            <span class="shot ph"
-            ><img
-                class="shot"
-                src="images/hope-1.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            ><span class="shot ph"
-            ><img
-                class="shot"
-                src="images/hope-2.jpg"
-                alt=""
-                onerror="this.remove()" /></span
-            ><span class="shot ph"
-            ><img
-                class="shot"
-                src="images/hope-3.jpg"
-                alt=""
-                onerror="this.remove()"
-            /></span>
-        </div>
+            <summary><span class="shot ph"><img class="shot" src="images/hope.jpg" alt="" onerror="this.remove()"></span>Concert for HOPE: A Benefit Concert</summary>
+            <p><b>Date:</b> August 22, 2026</p>
+            <p><b>Overview:</b> A benefit concert.</p>
+            <p><b>My role:</b> PPT, script and program flow</p>
+            <p><b>What I did:</b> I helped with the PPT, the script and the flow of the whole program.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/hope-1.jpg" alt="Concert for HOPE: A Benefit Concert screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/hope-2.jpg" alt="Concert for HOPE: A Benefit Concert screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/hope-3.jpg" alt="Concert for HOPE: A Benefit Concert screenshot 3" onerror="this.remove()"></span></div>
+            <p class="buttons"><a class="btn" href="https://www.facebook.com/share/p/19wFym5T4F/">View Facebook post</a></p>
+        </details>
+        <details class="card" id="cbmga">
+            <summary><span class="shot ph"><img class="shot" src="images/cbmga.jpg" alt="" onerror="this.remove()"></span>CBM General Assembly 2026</summary>
+            <p><b>Date:</b> August 7, 2026</p>
+            <p><b>Overview:</b> The College of Business and Management’s general assembly.</p>
+            <p><b>My role:</b> Display and sounds</p>
+            <p><b>What I did:</b> I handled the display using OBS, including the PPT, sounds and raffle wheel.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/cbmga-1.jpg" alt="CBM General Assembly 2026 screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/cbmga-2.jpg" alt="CBM General Assembly 2026 screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/cbmga-3.jpg" alt="CBM General Assembly 2026 screenshot 3" onerror="this.remove()"></span></div>
+        </details>
+        <details class="card" id="commencement">
+            <summary><span class="shot ph"><img class="shot" src="images/commencement.jpg" alt="" onerror="this.remove()"></span>87th Commencement Exercises, Graduate School of Education</summary>
+            <p><b>Date:</b> July 25, 2026</p>
+            <p><b>Overview:</b> The commencement exercises of the Graduate School of Education.</p>
+            <p><b>My role:</b> Livestream</p>
+            <p><b>What I did:</b> I livestreamed the ceremony on Facebook.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/commencement-1.jpg" alt="87th Commencement Exercises, Graduate School of Education screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/commencement-2.jpg" alt="87th Commencement Exercises, Graduate School of Education screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/commencement-3.jpg" alt="87th Commencement Exercises, Graduate School of Education screenshot 3" onerror="this.remove()"></span></div>
         </details>
     </div>
     </section>
-    <script>
-    document.querySelectorAll(".pick").forEach((g) => {
-        const panel = document.createElement("div");
-        panel.className = "panel";
-        panel.setAttribute("aria-live", "polite");
-        g.after(panel);
-        const items = [...g.children];
-        function show(d, scroll) {
+    <section>
+    <h2>Events 2025–2026</h2>
+    <div class="grid pick">
+        <details class="card" id="servers">
+            <summary><span class="shot ph"><img class="shot" src="images/servers.jpg" alt="" onerror="this.remove()"></span>Configure Servers, Improve Techniques</summary>
+            <p><b>Date:</b> March 26, 2026</p>
+            <p><b>Overview:</b> A CSIT workshop on Zoom about setting up virtual machines and local servers, led by Mr. Peter Paul Ocampo.</p>
+            <p><b>My role:</b> JPCS Treasurer</p>
+            <p><b>What I did:</b> I helped lead and support the workshop.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/servers-1.jpg" alt="Configure Servers, Improve Techniques screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/servers-2.jpg" alt="Configure Servers, Improve Techniques screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/servers-3.jpg" alt="Configure Servers, Improve Techniques screenshot 3" onerror="this.remove()"></span></div>
+        </details>
+        <details class="card" id="flcc">
+            <summary><span class="shot ph"><img class="shot" src="images/flcc.jpg" alt="" onerror="this.remove()"></span>FLCC 2026: MLBB E-Sports</summary>
+            <p><b>Date:</b> October 2025 to February 2026</p>
+            <p><b>Overview:</b> The Father Louis Chauvet Cup Mobile Legends tournament, an institutional event handled by JPCS, with online matches and a face-to-face final.</p>
+            <p><b>My role:</b> Publication materials and livestream</p>
+            <p><b>What I did:</b> I helped with the publication materials and captions, and with livestreaming.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/flcc-1.jpg" alt="FLCC 2026: MLBB E-Sports screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/flcc-2.jpg" alt="FLCC 2026: MLBB E-Sports screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/flcc-3.jpg" alt="FLCC 2026: MLBB E-Sports screenshot 3" onerror="this.remove()"></span></div>
+        </details>
+        <details class="card" id="network">
+            <summary><span class="shot ph"><img class="shot" src="images/network.jpg" alt="" onerror="this.remove()"></span>NetWork: Hands-On with SPUM’s Network</summary>
+            <p><b>Date:</b> November 13, 2025</p>
+            <p><b>Overview:</b> My first led event in JPCS. A seminar-workshop with Mr. Julius Riogelon on network design, configuration and troubleshooting, with an IDF tour, for 19 CSIT students. It was also a major project with JPCS for the 3rd year BSIT Advanced Networking course.</p>
+            <p><b>My role:</b> Project Head</p>
+            <p><b>What I did:</b> I handled the concept paper, letters, forms and food for the speaker. The team handled the pubmat and hosting.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/network-1.jpg" alt="NetWork: Hands-On with SPUM’s Network screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/network-2.jpg" alt="NetWork: Hands-On with SPUM’s Network screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/network-3.jpg" alt="NetWork: Hands-On with SPUM’s Network screenshot 3" onerror="this.remove()"></span></div>
+        </details>
+        <details class="card" id="csitga">
+            <summary><span class="shot ph"><img class="shot" src="images/csitga.jpg" alt="" onerror="this.remove()"></span>CSIT General Assembly and Cybersecurity Seminar</summary>
+            <p><b>Date:</b> September 5, 2025</p>
+            <p><b>Overview:</b> A kumustahan and getting-to-know-you for freshmen up to seniors, with a cybersecurity seminar by Dr. Elizalde J. Duran.</p>
+            <p><b>My role:</b> Event preparation and host</p>
+            <p><b>What I did:</b> I hosted and helped with the concept paper (budget and logistics), invitation and excuse letters, reservation and uniform forms, and the pubmat.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/csitga-1.jpg" alt="CSIT General Assembly and Cybersecurity Seminar screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/csitga-2.jpg" alt="CSIT General Assembly and Cybersecurity Seminar screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/csitga-3.jpg" alt="CSIT General Assembly and Cybersecurity Seminar screenshot 3" onerror="this.remove()"></span></div>
+        </details>
+        <details class="card" id="turnover">
+            <summary><span class="shot ph"><img class="shot" src="images/turnover.jpg" alt="" onerror="this.remove()"></span>PSG Turnover</summary>
+            <p><b>Date:</b> 2025–2026</p>
+            <p><b>Overview:</b> The turnover ceremony of the PSG.</p>
+            <p><b>My role:</b> PPT and sounds</p>
+            <p><b>What I did:</b> I was in charge of the PPT and sounds.</p>
+            <div class="grid"><span class="shot ph"><img class="shot" src="images/turnover-1.jpg" alt="PSG Turnover screenshot 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/turnover-2.jpg" alt="PSG Turnover screenshot 2" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/turnover-3.jpg" alt="PSG Turnover screenshot 3" onerror="this.remove()"></span></div>
+        </details>
+    </div>
+    </section>
+<script>
+document.querySelectorAll(".pick").forEach((g) => {
+    const panel = document.createElement("div");
+    panel.className = "panel";
+    panel.setAttribute("aria-live", "polite");
+    panel.style.gridColumn = "1 / -1";
+    panel.style.marginTop = "0";
+    panel.hidden = true;
+    const items = [...g.children];
+    g.append(panel);
+    const key = "open-" + location.pathname + items[0].id;
+    let current = null;
+
+    function place() {
+        if (!current) return;
+        panel.hidden = true;
+        const row = items.filter((x) => x.offsetTop === current.offsetTop);
+        row[row.length - 1].after(panel);
+        panel.hidden = false;
+    }
+    addEventListener("resize", place);
+
+    function show(d) {
+        current = d;
+        sessionStorage.setItem(key, d ? d.id : "");
         items.forEach((x) => x.classList.toggle("on", x === d));
+        panel.hidden = true;
+        if (!d) return;
         const h = document.createElement("h3");
         h.textContent = d.querySelector("summary").textContent;
-        panel.replaceChildren(
-            h,
-            ...[...d.children].slice(1).map((n) => n.cloneNode(true)),
-        );
-        if (scroll)
-            panel.scrollIntoView({ behavior: "smooth", block: "nearest" });
-        }
-        items.forEach((d) =>
+        panel.replaceChildren(h, ...[...d.children].slice(1).map((n) => n.cloneNode(true)));
+        place();
+        d.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    items.forEach((d) =>
         d.querySelector("summary").addEventListener("click", (e) => {
             e.preventDefault();
-            show(d, true);
-        }),
-        );
-        function fromLink() {
+            show(d === current ? null : d);
+        })
+    );
+
+    function fromLink() {
         const d = items.find((x) => x.id === location.hash.slice(1));
-        if (d) show(d, true);
-        return d;
-        }
-        addEventListener("hashchange", fromLink);
-        if (!fromLink()) show(items[0]);
-    });
-    </script>
+        if (!d) return false;
+        show(d);
+        history.replaceState(null, "", location.pathname);
+        return true;
+    }
+    addEventListener("hashchange", fromLink);
+    if (!fromLink()) {
+        const last = items.find((x) => x.id === sessionStorage.getItem(key));
+        if (last) show(last);
+    }
+});
+</script>
     <footer>BALTERO, Alliyah Margarette Nicole R. | BSIT 4</footer>
 </body>
 </html>
