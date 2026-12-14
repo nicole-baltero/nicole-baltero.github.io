@@ -4,6 +4,7 @@
   --red: #b22222;
   --maroon: #5e0e17;
   --blue: #b0bfc6;
+  --summary-bg: #1f1f1f;
 }
 
 /* ===== BASE ===== */
@@ -233,15 +234,15 @@ details.card p {
 }
 .ph {
   position: relative;
-  background: #cfc8c8;
+  background: var(--summary-bg);
+  padding-top: 1rem;
 }
+
 .ph::before {
-  content: "Add photo";
   position: absolute;
   inset: 0;
   display: grid;
   place-content: center;
-  color: #444;
 }
 .ph img {
   position: relative;
