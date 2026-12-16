@@ -9,16 +9,22 @@
     <link href="style.css" rel="stylesheet">
     <style>
         section { text-align: center; }
-        .years { display: flex; flex-wrap: wrap; justify-content: center; }
-        .years > details { flex: 0 1 260px; align-self: stretch; }
-        .years > details.on { outline: 4px solid #e8545a; }
-        .years summary { list-style: none; border: 0; }
-        .years > .panel { flex: 0 0 100%; margin-top: 0; }
         .titles, .panel ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
         .titles button { background: #5e0e17; color: #e8e4e4; border: 2px solid transparent; font: inherit; padding: 0.3rem 0.7rem; cursor: pointer; }
         .titles button.on { background: #b22222; border-color: #fff; }
-        .panel > div > .grid { max-width: 600px; margin: 1rem auto 0; }
-        .panel .shot { object-fit: contain; }
+        .years { display: flex; flex-wrap: wrap; justify-content: center; }
+        .years > details { flex: 0 1 260px; }
+        .years > details.on { outline: 4px solid #e8545a; }
+        .years summary { list-style: none; border: 0; }
+        .years > .panel { flex: 0 0 100%; margin-top: 0; }
+        .panel > div > .grid { max-width: 1100px; margin: 0.5rem auto 0; align-items: stretch; }
+        .panel > div > .grid:has(> :only-child) { max-width: 600px; }
+        .panel .shot.ph { aspect-ratio: auto; background: none; margin: 0; }
+        .panel img.shot { width: 100%; height: auto; aspect-ratio: auto; margin: 0; }
+        .panel .ph:empty { aspect-ratio: 4/3; }
+        .years > details > summary { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 6.5rem; }
+        .titles.twocol { display: grid; grid-template-columns: repeat(2, max-content); justify-content: center; }
+        .panel .sem { display: flex; flex-direction: column; justify-content: center; align-items: center;}
     </style>
 </head>
 <body>
@@ -31,31 +37,32 @@
     <section>
     <h2>Achievements</h2>
     <div class="grid years">
-        <details class="card" id="honors">
+        <details class="card" id="honors" data-cols="5">
             <summary>Academic Honors</summary>
-            <details class="card" id="dl-2526-1">
-                <summary>Dean’s List, 1st Sem 2025–2026</summary>
-                <p><b>A.Y.:</b> 2025–2026</p>
-                <p><b>Semester:</b> 1st</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/dl-2526-1.jpg" alt="Dean’s List, 1st Sem 2025–2026" onerror="this.remove()"></span></div>
+            <details class="card" id="pl-2526-1">
+                <summary>A.Y. 2025–2026 | 2nd Semester</summary>
+                <p><b>President's List</b></p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/2526s-1.jpg" alt="President’s List, 2nd Sem 2025–2026" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/achievements/2526s-2.jpg" alt="President’s List, 2nd Sem 2025–2026, photo 2" onerror="this.remove()"></span></div>
+            </details>
+            <details class="card" id="pl-2526-2">
+                <summary>A.Y. 2025–2026 | 1st Semester</summary>
+                <p><b>Dean's List</b></p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/2526f-1.jpg" alt="Dean’s List, 1st Sem 2025–2026" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/achievements/2526f-2.jpg" alt="Dean’s List, 1st Sem 2025–2026, photo 2" onerror="this.remove()"></span></div>
             </details>
             <details class="card" id="dl-2425-2">
-                <summary>Dean’s List, 2nd Sem 2024–2025</summary>
-                <p><b>A.Y.:</b> 2024–2025</p>
-                <p><b>Semester:</b> 2nd</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/dl-2425-2.jpg" alt="Dean’s List, 2nd Sem 2024–2025" onerror="this.remove()"></span></div>
+                <summary>A.Y. 2024–2025 | 2nd Semester</summary>
+                <p><b>Dean's List</b></p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/2425s-1.jpg" alt="Dean’s List, 2nd Sem 2024–2025" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/achievements/2425s-2.jpg" alt="Dean’s List, 2nd Sem 2024–2025, photo 2" onerror="this.remove()"></span></div>
             </details>
             <details class="card" id="dl-2425-1">
-                <summary>Dean’s List, 1st Sem 2024–2025</summary>
-                <p><b>A.Y.:</b> 2024–2025</p>
-                <p><b>Semester:</b> 1st</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/dl-2425-1.jpg" alt="Dean’s List, 1st Sem 2024–2025" onerror="this.remove()"></span></div>
+                <summary>A.Y. 2024–2025 | 1st Semester</summary>
+                <p><b>Dean's List</b></p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/2425f-1.jpg" alt="Dean’s List, 1st Sem 2024–2025" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/achievements/2425f-2.jpg" alt="Dean’s List, 1st Sem 2024–2025, photo 2" onerror="this.remove()"></span></div>
             </details>
             <details class="card" id="pl-2324-2">
-                <summary>President’s List, 2nd Sem 2023–2024</summary>
-                <p><b>A.Y.:</b> 2023–2024</p>
-                <p><b>Semester:</b> 2nd</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/pl-2324-2.jpg" alt="President’s List, 2nd Sem 2023–2024" onerror="this.remove()"></span></div>
+                <summary>A.Y. 2023–2024 | 2nd Semester</summary>
+                <p><b>President's List</b></p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/2324s-1.jpg" alt="President’s List, 2nd Sem 2023–2024" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/achievements/2324s-2.jpg" alt="President’s List, 2nd Sem 2023–2024, photo 2" onerror="this.remove()"></span></div>
             </details>
         </details>
         <details class="card" id="certifications">
@@ -64,28 +71,77 @@
                 <summary>Microsoft Azure Fundamentals (AZ-900)</summary>
                 <p><b>Issued by:</b> Microsoft</p>
                 <p><b>Date:</b> December 2024</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/cert1.jpg" alt="Microsoft Azure Fundamentals (AZ-900)" onerror="this.remove()"></span></div>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/msazure.jpg" alt="Microsoft Azure Fundamentals (AZ-900)" onerror="this.remove()"></span></div>
             </details>
         </details>
         <details class="card" id="organization">
             <summary>Recognition</summary>
-            <details class="card" id="org-year">
-                <summary>Co-Curricular Organization of the Year</summary>
-                <p><b>A.Y.:</b> 2025–2026</p>
-                <p><b>Role:</b> Treasurer of JPCS SPU Manila Chapter</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/org-year.jpg" alt="Co-Curricular Organization of the Year" onerror="this.remove()"></span></div>
-            </details>
             <details class="card" id="appreciation-night">
                 <summary>Appreciation Night ’26</summary>
                 <p><b>Date:</b> December 5, 2026</p>
                 <p><b>Given for:</b> Serving on the Technical Committee</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/appreciation-night.jpg" alt="Appreciation Night ’26" onerror="this.remove()"></span></div>
+                <!-- <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/appreciation-night.jpg" alt="Appreciation Night ’26" onerror="this.remove()"></span></div> -->
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/events/appreciation-1.jpg" alt="CBM Appreciation Night ’26 1" onerror="this.remove()"></span><span class="shot ph"><img class="shot" src="images/events/appreciation-3.jpg" alt="CBM Appreciation Night ’26 3" onerror="this.remove()"></span></div>
             </details>
             <details class="card" id="cbm-outreach">
                 <summary>CBM Outreach Program</summary>
                 <p><b>Date:</b> November 9, 2026</p>
                 <p><b>Given for:</b> Active participation in Strategic Marketing Management for MSMEs</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/cbm-outreach.jpg" alt="CBM Outreach Program" onerror="this.remove()"></span></div>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/events/outreach-1.jpg" alt="CBM Outreach Program" onerror="this.remove()"></span></div>
+            </details>
+            <details class="card" id="camerahaus-tour">
+                <summary>CameraHaus Campus Tour 2026</summary>
+                <p><b>Date:</b> September 25, 2026</p>
+                <p><b>Given for:</b> Serving as the Campus Tour Tech Committee Team Lead</p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/events/camerahaus-1.jpg" alt="CameraHaus Campus Tour 2026" onerror="this.remove()"></span></div>
+            </details>
+            <details class="card" id="org-year">
+                <summary>Co-Curricular Organization of the Year</summary>
+                <p><b>A.Y.:</b> 2025–2026</p>
+                <p><b>Role:</b> Treasurer of the Junior Philippine Computer Society - SPU Manila Chapter</p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/org-year.jpg" alt="Co-Curricular Organization of the Year" onerror="this.remove()"></span></div>
+            </details>            
+        </details>
+                <details class="card" id="training">
+            <summary>Seminars</summary>
+            <details class="card" id="sem2627">
+                <summary>A.Y. 2026–2027</summary>
+                <div class="grid">
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/career-education.jpg" alt="Career Education Seminar certificate" onerror="this.parentElement.remove()"></span><p>Career Education Seminar<br>(November 23, 2026)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/eap.jpg" alt="Emergency Action Plan Awareness Seminar certificate" onerror="this.parentElement.remove()"></span><p>Emergency Action Plan Awareness Seminar<br>(October 12, 2026)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/jpcs-gh.jpg" alt="Version Control 101: A GitHub Workshop certificate" onerror="this.parentElement.remove()"></span><p>Version Control 101: A GitHub Workshop<br>(October 8, 2026)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/techtalks.jpg" alt="PCS MMM-TechTalks: Building an AI-Ready Workforce certificate" onerror="this.parentElement.remove()"></span><p>PCS MMM-TechTalks<br>(September 26, 2026)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/safe-person.jpg" alt="Be the Safe Person certificate" onerror="this.parentElement.remove()"></span><p>Be the Safe Person<br>(September 21, 2026)</p></div>
+                </div>
+            </details>
+            <details class="card" id="sem2526">
+                <summary>A.Y. 2025–2026</summary>
+                <div class="grid">
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/jpcs-servers.jpg" alt="Configure Servers, Improve Techniques certificate" onerror="this.parentElement.remove()"></span><p>Configure Servers, Improve Techniques<br>(March 26, 2026)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/looking-back.jpg" alt="Looking Back and Moving Forward certificate" onerror="this.parentElement.remove()"></span><p>Looking Back and Moving Forward<br>(March 12, 2026)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/psite-2026.jpg" alt="PSITE-NCR Student Congress ’26 certificate" onerror="this.parentElement.remove()"></span><p>PSITE-NCR Student Congress ’26<br>(February 27, 2026)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/jpcs-networking.jpg" alt="NetWork: Hands-On with SPUM’s Network certificate" onerror="this.parentElement.remove()"></span><p>NetWork: Hands-On with SPUM’s Network<br>(November 13, 2025)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/jpcs-cybersecurity.jpg" alt="CSIT Assembly and Cybersecurity Seminar certificate" onerror="this.parentElement.remove()"></span><p>CSIT Assembly and Cybersecurity Seminar<br>(September 5, 2025)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/psg-leadership.jpg" alt="PSG Leadership Training certificate" onerror="this.parentElement.remove()"></span><p>PSG Leadership Training<br>(August 8, 2025)</p></div>
+                </div>
+            </details>
+            <details class="card" id="sem2425">
+                <summary>A.Y. 2024–2025</summary>
+                <div class="grid">
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/empowering-choices.jpg" alt="Empowering Choices, Upholding What’s Right certificate" onerror="this.parentElement.remove()"></span><p>Empowering Choices, Upholding What’s Right<br>(March 26, 2025)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/roots-reefs.jpg" alt="Roots and Reefs certificate" onerror="this.parentElement.remove()"></span><p>Roots and Reefs<br>(March 24, 2025)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/msazure.jpg" alt="Microsoft Azure Training certificate" onerror="this.parentElement.remove()"></span><p>Microsoft Azure Training<br>(November 23, 2024)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/tech-talk.jpg" alt="Tech Talk: Cybersecurity certificate" onerror="this.parentElement.remove()"></span><p>Tech Talk: Cybersecurity<br>(September 24, 2024)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/career-talk.jpg" alt="Career Talk: Data Analytics and You certificate" onerror="this.parentElement.remove()"></span><p>Career Talk: Data Analytics and You<br>(September 21, 2024)</p></div>
+                </div>
+            </details>
+            <details class="card" id="sem2324">
+                <summary>A.Y. 2023–2024</summary>
+                <div class="grid">
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/pc-assembly.jpg" alt="PC Assembly, Disassembly and Network certificate" onerror="this.parentElement.remove()"></span><p>PC Assembly, Disassembly and Network<br>(May 4, 2024)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/psite-2024.jpg" alt="PSITE-NCR Student Congress 2024 certificate" onerror="this.parentElement.remove()"></span><p>PSITE-NCR Student Congress 2024<br>(March 20, 2024)</p></div>
+                    <div class="sem"><span class="shot ph"><img class="shot" src="images/achievements/seminars/jpcs-flutter.jpg" alt="Cross-platform App Development certificate" onerror="this.parentElement.remove()"></span><p>Cross-platform App Development<br>(February 19, 2024)</p></div>
+                </div>
             </details>
         </details>
         <details class="card" id="certificates">
@@ -93,187 +149,146 @@
             <details class="card" id="course10">
                 <summary>Hardware and Upgrade Support</summary>
                 <p><b>Provider:</b> Cisco Networking Academy</p>
-                <p><b>Date:</b> July 2026</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/hardware.jpg" alt="Hardware and Upgrade Support" onerror="this.remove()"></span></div>
-            </details>
-            <details class="card" id="course7">
-                <summary>Getting Started with Packet Tracer</summary>
-                <p><b>Provider:</b> Cisco Networking Academy</p>
-                <p><b>Date:</b> May 2025</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/cert7.jpg" alt="Getting Started with Packet Tracer" onerror="this.remove()"></span></div>
-            </details>
-            <details class="card" id="course8">
-                <summary>Networking with Packet Tracer</summary>
-                <p><b>Provider:</b> Cisco Networking Academy</p>
-                <p><b>Date:</b> May 2025</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/cert8.jpg" alt="Networking with Packet Tracer" onerror="this.remove()"></span></div>
+                <p><b>Date:</b> July 30, 2026</p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/certificates/hardware.jpg" alt="Hardware and Upgrade Support" onerror="this.remove()"></span></div>
             </details>
             <details class="card" id="course9">
                 <summary>IoT with Packet Tracer</summary>
                 <p><b>Provider:</b> Cisco Networking Academy</p>
-                <p><b>Date:</b> May 2025</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/cert9.jpg" alt="IoT with Packet Tracer" onerror="this.remove()"></span></div>
+                <p><b>Date:</b> May 22, 2025</p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/certificates/cert9.jpg" alt="IoT with Packet Tracer" onerror="this.remove()"></span></div>
+            </details>
+            <details class="card" id="course8">
+                <summary>Networking with Packet Tracer</summary>
+                <p><b>Provider:</b> Cisco Networking Academy</p>
+                <p><b>Date:</b> May 22, 2025</p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/certificates/cert8.jpg" alt="Networking with Packet Tracer" onerror="this.remove()"></span></div>
+            </details>
+            <details class="card" id="course7">
+                <summary>Getting Started with Packet Tracer</summary>
+                <p><b>Provider:</b> Cisco Networking Academy</p>
+                <p><b>Date:</b> May 22, 2025</p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/certificates/cert7.jpg" alt="Getting Started with Packet Tracer" onerror="this.remove()"></span></div>
             </details>
             <details class="card" id="course6">
                 <summary>Linear Data Structures</summary>
                 <p><b>Provider:</b> Codecademy</p>
-                <p><b>Date:</b> December 2024</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/cert6.jpg" alt="Linear Data Structures" onerror="this.remove()"></span></div>
+                <p><b>Date:</b> December 12, 2024</p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/certificates/cert6.jpg" alt="Linear Data Structures" onerror="this.remove()"></span></div>
             </details>
             <details class="card" id="course5">
                 <summary>Java: Object-Oriented Programming</summary>
                 <p><b>Provider:</b> Codecademy</p>
-                <p><b>Date:</b> December 2024</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/cert5.jpg" alt="Java: Object-Oriented Programming" onerror="this.remove()"></span></div>
+                <p><b>Date:</b> December 12, 2024</p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/certificates/cert5.jpg" alt="Java: Object-Oriented Programming" onerror="this.remove()"></span></div>
             </details>
             <details class="card" id="course4">
                 <summary>Python: Deques</summary>
                 <p><b>Provider:</b> Codecademy</p>
-                <p><b>Date:</b> December 2024</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/cert4.jpg" alt="Python: Deques" onerror="this.remove()"></span></div>
+                <p><b>Date:</b> December 12, 2024</p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/certificates/cert4.jpg" alt="Python: Deques" onerror="this.remove()"></span></div>
             </details>
             <details class="card" id="course3">
                 <summary>Code Foundations</summary>
                 <p><b>Provider:</b> Codecademy</p>
-                <p><b>Date:</b> November 2024</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/cert3.jpg" alt="Code Foundations" onerror="this.remove()"></span></div>
+                <p><b>Date:</b> November 29, 2024</p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/certificates/cert3.jpg" alt="Code Foundations" onerror="this.remove()"></span></div>
             </details>
             <details class="card" id="course2">
                 <summary>Learn How to Code</summary>
                 <p><b>Provider:</b> Codecademy</p>
-                <p><b>Date:</b> November 2024</p>
-                <div class="grid"><span class="shot ph"><img class="shot" src="images/cert2.jpg" alt="Learn How to Code" onerror="this.remove()"></span></div>
-            </details>
-        </details>
-        <details class="card" id="training">
-            <summary>Seminars</summary>
-            <details class="card" id="sem2627">
-                <summary>A.Y. 2026–2027</summary>
-                <ul>
-                    <li>Emergency Action Plan Awareness Seminar (Oct 12, 2026)</li>
-                    <li>Version Control 101: A GitHub Workshop (Oct 8, 2026)</li>
-                    <li>PCS MMM-TechTalks: Building an AI-Ready Workforce (Sep 26, 2026)</li>
-                    <li>CameraHaus Campus Tour (Sep 25, 2026)</li>
-                    <li>Be the Safe Person (Sep 21, 2026)</li>
-                </ul>
-            </details>
-            <details class="card" id="sem2526">
-                <summary>A.Y. 2025–2026</summary>
-                <ul>
-                    <li>Configure Servers, Improve Techniques (Mar 26, 2026)</li>
-                    <li>Looking Back and Moving Forward (Mar 12, 2026)</li>
-                    <li>PSITE-NCR Student Congress ’26 (Feb 27, 2026)</li>
-                    <li>NetWork: Hands-On with SPUM’s Network (Nov 13, 2025)</li>
-                    <li>CSIT Assembly and Cybersecurity Seminar (Sep 5, 2025)</li>
-                    <li>PSG Leadership Training (Aug 8, 2025)</li>
-                </ul>
-            </details>
-            <details class="card" id="sem2425">
-                <summary>A.Y. 2024–2025</summary>
-                <ul>
-                    <li>Empowering Choices, Upholding What’s Right (Mar 26, 2025)</li>
-                    <li>Roots and Reefs (Mar 24, 2025)</li>
-                    <li>Microsoft Azure Training (Nov 23, 2024)</li>
-                    <li>Tech Talk: Cybersecurity (Sep 24, 2024)</li>
-                    <li>Career Talk: Data Analytics and You (Sep 21, 2024)</li>
-                </ul>
-            </details>
-            <details class="card" id="sem2324">
-                <summary>A.Y. 2023–2024</summary>
-                <ul>
-                    <li>PC Assembly, Disassembly and Network (May 4, 2024)</li>
-                    <li>PSITE-NCR Student Congress 2024 (Mar 20, 2024)</li>
-                    <li>Cross-platform App Development (Feb 19, 2024)</li>
-                </ul>
+                <p><b>Date:</b> November 29, 2024</p>
+                <div class="grid"><span class="shot ph"><img class="shot" src="images/achievements/certificates/cert2.jpg" alt="Learn How to Code" onerror="this.remove()"></span></div>
             </details>
         </details>
     </div>
     </section>
-<script>
-(() => {
-    const grid = document.querySelector(".years");
-    const cards = [...grid.children];
-    const panel = document.createElement("div");
-    panel.className = "panel";
-    panel.hidden = true;
-    const titles = document.createElement("div");
-    titles.className = "titles";
-    const content = document.createElement("div");
-    content.setAttribute("aria-live", "polite");
-    panel.append(titles, content);
-    grid.append(panel);
-    let card = null;
-
-    function save(cardId, itemId) {
-        sessionStorage.setItem("achCard", cardId);
-        sessionStorage.setItem("achItem", itemId);
-    }
-    function place() {
-        if (!card) return;
+    <script>
+    (() => {
+        const grid = document.querySelector(".years");
+        const cards = [...grid.children];
+        const panel = document.createElement("div");
+        panel.className = "panel";
         panel.hidden = true;
-        const row = cards.filter((c) => c.offsetTop === card.offsetTop);
-        row[row.length - 1].after(panel);
-        panel.hidden = false;
-    }
-    function showItem(d, button) {
-        const open = button.classList.contains("on");
-        [...titles.children].forEach((b) => b.classList.remove("on"));
-        content.replaceChildren();
-        save(card.id, open ? "" : d.id);
-        if (open) return;
-        button.classList.add("on");
-        const h = document.createElement("h3");
-        h.textContent = d.querySelector("summary").textContent;
-        h.style.marginTop = "1.5rem";
-        content.append(h, ...[...d.children].slice(1).map((n) => n.cloneNode(true)));
-    }
-    function showCard(c) {
-        card = c;
-        save(c ? c.id : "", "");
-        cards.forEach((x) => x.classList.toggle("on", x === c));
-        panel.hidden = true;
-        titles.replaceChildren();
-        content.replaceChildren();
-        if (!c) return;
-        c.querySelectorAll(":scope > details").forEach((d) => {
-            const b = document.createElement("button");
-            b.type = "button";
-            b.textContent = d.querySelector("summary").textContent;
-            b.dataset.id = d.id;
-            b.addEventListener("click", () => showItem(d, b));
-            titles.append(b);
-        });
-        place();
-    }
-    cards.forEach((c) =>
-        c.querySelector(":scope > summary").addEventListener("click", (e) => {
-            e.preventDefault();
-            showCard(c === card ? null : c);
-        })
-    );
-    function fromLink() {
-        const c = cards.find((x) => x.id === location.hash.slice(1));
-        if (!c) return false;
-        showCard(c);
-        history.replaceState(null, "", location.pathname);
-        panel.scrollIntoView({ behavior: "smooth" });
-        return true;
-    }
-    addEventListener("resize", place);
-    addEventListener("hashchange", fromLink);
+        const titles = document.createElement("div");
+        titles.className = "titles";
+        const content = document.createElement("div");
+        content.setAttribute("aria-live", "polite");
+        panel.append(titles, content);
+        grid.append(panel);
+        let card = null;
 
-    const savedCard = sessionStorage.getItem("achCard");
-    const savedItem = sessionStorage.getItem("achItem");
-    if (!fromLink()) {
-        const c = cards.find((x) => x.id === savedCard);
-        if (c) {
-            showCard(c);
-            const b = [...titles.children].find((x) => x.dataset.id === savedItem);
-            if (b) b.click();
+        function save(cardId, itemId) {
+            sessionStorage.setItem("achCard", cardId);
+            sessionStorage.setItem("achItem", itemId);
         }
-    }
-})();
-</script>
+        function place() {
+            if (!card) return;
+            panel.hidden = true;
+            const row = cards.filter((c) => c.offsetTop === card.offsetTop);
+            row[row.length - 1].after(panel);
+            panel.hidden = false;
+        }
+        function showItem(d, button) {
+            const open = button.classList.contains("on");
+            [...titles.children].forEach((b) => b.classList.remove("on"));
+            content.replaceChildren();
+            save(card.id, open ? "" : d.id);
+            if (open) return;
+            button.classList.add("on");
+            const h = document.createElement("h3");
+            h.textContent = d.querySelector("summary").textContent;
+            h.style.marginTop = "1.5rem";
+            content.append(h, ...[...d.children].slice(1).map((n) => n.cloneNode(true)));
+        }
+        function showCard(c) {
+            card = c;
+            save(c ? c.id : "", "");
+            cards.forEach((x) => x.classList.toggle("on", x === c));
+            panel.hidden = true;
+            titles.replaceChildren();
+            titles.classList.toggle("twocol", c.dataset.cols === "2");
+            content.replaceChildren();
+            if (!c) return;
+            c.querySelectorAll(":scope > details").forEach((d) => {
+                const b = document.createElement("button");
+                b.type = "button";
+                b.textContent = d.querySelector("summary").textContent;
+                b.dataset.id = d.id;
+                b.addEventListener("click", () => showItem(d, b));
+                titles.append(b);
+            });
+            place();
+        }
+        cards.forEach((c) =>
+            c.querySelector(":scope > summary").addEventListener("click", (e) => {
+                e.preventDefault();
+                showCard(c === card ? null : c);
+            })
+        );
+        function fromLink() {
+            const c = cards.find((x) => x.id === location.hash.slice(1));
+            if (!c) return false;
+            showCard(c);
+            history.replaceState(null, "", location.pathname);
+            panel.scrollIntoView({ behavior: "smooth" });
+            return true;
+        }
+        addEventListener("resize", place);
+        addEventListener("hashchange", fromLink);
+
+        const savedCard = sessionStorage.getItem("achCard");
+        const savedItem = sessionStorage.getItem("achItem");
+        if (!fromLink()) {
+            const c = cards.find((x) => x.id === savedCard);
+            if (c) {
+                showCard(c);
+                const b = [...titles.children].find((x) => x.dataset.id === savedItem);
+                if (b) b.click();
+            }
+        }
+    })();
+    </script>
     <footer>BALTERO, Alliyah Margarette Nicole R. | BSIT 4</footer>
 </body>
 </html>

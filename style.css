@@ -127,7 +127,7 @@ header {
   justify-content: space-between;
   align-items: center;
   min-height: min(80vh, 56vw);
-  background: url(images/homepage.jpg) center/cover;
+  background: url(images/homepage.jpg) center/cover no-repeat;
 }
 
 header div {
@@ -232,6 +232,7 @@ details.card p {
   object-fit: cover;
   margin-bottom: 0.6rem;
 }
+
 .ph {
   position: relative;
   background: var(--summary-bg);
@@ -248,23 +249,26 @@ details.card p {
   position: relative;
   margin: 0;
 }
-figure,
-.cert {
+
+figure, .cert {
   background: var(--maroon);
   padding: 0.8rem;
   box-shadow: 5px 5px 0 var(--blue);
   text-align: center;
   font-family: Silkscreen, sans-serif;
 }
+
 .cert {
   text-decoration: none;
 }
+
 .cert img {
   width: 100%;
   aspect-ratio: 4/3;
   object-fit: contain;
   background: #fff;
 }
+
 .cert span {
   display: block;
 }
@@ -283,18 +287,21 @@ figure,
   text-align: center;
   overflow-wrap: anywhere;
 }
+
 .social h3 {
   font:
     clamp(1.6rem, 2.6vw, 2.6rem) Silkscreen,
     sans-serif;
   letter-spacing: 0.1em;
 }
+
 .social img {
   width: 140px;
   aspect-ratio: 1;
   object-fit: contain;
   border-radius: 50%;
 }
+
 .btn {
   display: inline-block;
   padding: 0.4rem 1.2rem;
@@ -308,12 +315,13 @@ figure,
   text-decoration: none;
   cursor: pointer;
 }
+
 form {
   display: grid;
   gap: 1rem;
 }
-input,
-textarea {
+
+input, textarea {
   display: block;
   width: 100%;
   font: inherit;
@@ -336,6 +344,7 @@ textarea {
     margin: 0;
   }
 }
+
 @media (max-width: 600px) {
   nav a {
     padding: 0.2rem 0.45rem;
